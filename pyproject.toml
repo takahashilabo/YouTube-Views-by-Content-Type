@@ -1,0 +1,10 @@
+[project]
+name = "youtube-views-by-type"
+version = "0.1.0"
+description = "Get YouTube video view counts categorized by content type (Short / Long)"
+requires-python = ">=3.11"
+dependencies = [
+    "google-api-python-client>=2.0",
+    "python-dotenv>=1.0",
+    "isodate>=0.6",
+]

@@ -1,0 +1,16 @@
+# Python virtual environment
+.venv/
+
+# Secrets and local env files
+.env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# macOS
+.DS_Store
